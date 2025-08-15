@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.backgraund{
+    background-image: url(../img/header-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 940px;
+    
+}
+.button{
+    width: 215px;
+height: 44px;
+border-radius: 22px;
+background: rgba(136, 98, 57, 1);
+border: 0;
+color: rgba(255, 255, 255, 1);
+}
+.nav-tel p{
+color: rgba(255, 255, 255, 1);
+
+}
+.nav-line{
+    width: 100%;
+background-color: rgba(255, 255, 255, 1);
+border-width: 1px;
+height: 1px;
+
+}
+.navbar-links{
+    color: rgba(255, 255, 255, 1);
+    text-decoration: none;
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+}
+.header-text p{
+    
+    font-family: PT Serif;
+font-weight: 700;
+font-size: 90px;
+color: rgba(31, 30, 30, 1);
+}
+.header-text-button p{
+    max-width: 422px;
+height: 59px;
+font-family: Roboto;
+font-weight: 700;
+font-size: 20px;
+color: rgba(31, 30, 30, 1);
+
+
+}
+.header-text-button{
+    height: 509px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.header{
+    height: 540px;
+}
+.sher{
+    background-image: url(../img/fon3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 544px;
+}
+.tree{
+    background-image: url(../img/fon1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 256px;
+}
+
+
+.main-bg{
+    background-color: #886239;
+}
+
+.meta p{
+    font-family: PT Serif;
+    font-weight: 700;
+    font-size: 58px;
+    line-height: 130%;
+    display: flex;
+    
+}
+
+.footer{
+    background-color: #EAEAEA;
+    height: 552px;
+}
+
+.koment{
+    width: 832px;
+    height: 112px;
+    border-width: 1px;
+
+}
+
+
+.box-12 p{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+line-height: 130%;
+ padding-top: 11px;
+
+}
+
+
+.footer-bg{
+    background-color: #1F1E1E;
+    height: 351px;
+    color: white;
+
+}
